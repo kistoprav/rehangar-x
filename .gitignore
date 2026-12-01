@@ -1,0 +1,14 @@
+*.zip
+*.7z
+*.rar
+*.pkg
+*.exe
+*.pyd
+*.dll
+*.dat
+*.log
+*.wotreplay
+builds/
+Thumbs.db
+desktop.ini
+.DS_Store

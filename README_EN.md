@@ -21,7 +21,7 @@ Tired of one-sided 3-minute stomps in modern tank games? Burned out by bloated m
 * **Battle modes:** Standard Battle, Encounter, Assault, and Free-For-All Deathmatch (Tier VIII+, no SPG).
 * **Night battles with working headlights and dynamic lighting:** every tank lights the road ahead with its headlights, while gun flashes, explosions, and splashes cast real light across the terrain *(available in Night Mode)*.
 * **True 2012 atmosphere:** preserved classic UI, original soundscape, and custom Siberian night hangars.
-* **Native launcher & 3D Route Studio:** `WOTLauncher.exe` handles switching between Classic and Extended modes, hangar and time-of-day selection, graphics/FPS tuning, replay playback, and file integrity checks. `ReHangarStudio.exe` lets you edit bot routes, place TD ambush spots, and inspect AI decisions live in battle.
+* **Native launcher & 3D Route Studio:** `ReHangarLauncher.exe` handles switching between Classic and Extended modes (with automatic expansion pack detection & one-click download), built-in GitHub update checks, hangar and time-of-day selection, graphics/FPS tuning, replay playback, and file integrity checks. `ReHangarStudio.exe` lets you edit bot routes, place TD ambush spots, and inspect AI decisions live in battle.
 
 ---
 
@@ -55,21 +55,21 @@ Tired of one-sided 3-minute stomps in modern tank games? Burned out by bloated m
 ## Installation
 
 1. **Get the clean base client:** [Download clean WoT 0.8.2 client](https://public-repo.com/wot/World-of-tanks-pre1.0/0.8.02/RU/World_of_Tanks_0.08.02.00.00_RU_0349_SD.7z) and extract it to a folder of your choice.
-2. **Install ReHangar X:** grab the latest archive from [Releases](../../releases/latest) and extract it into the client root folder, overwriting files when prompted. If you want all 372 tanks and 45 maps for **Extended Battles**, extract the optional **Expansion Pack** into the same folder (`res_mods/0.8.2/packages/`).
-3. **Launch and play:** run `WOTLauncher.exe`, pick your mode (**Classic 0.8.2** or **Extended Battles**), and hit **PLAY**.
+2. **Install ReHangar X:** grab `ReHangarX_v1.0.zip` from [Releases](../../releases/latest) and extract it into the client root folder, overwriting files when prompted.
+3. **Launch and play:** run `ReHangarLauncher.exe` and hit **PLAY** (**Classic 0.8.2** works right out of the box). To unlock all 372 tanks, 45 maps, and 17 hangars in **Extended Battles**, simply click it in the launcher — `ReHangarLauncher.exe` will offer to download and install the Expansion Pack automatically, or you can extract `ReHangarX_Expansion_Part*.zip` into the client root manually.
 
 ---
 
 ## FAQ
 
 **Do I need an internet connection to play?**
-No. The hangar, economy, crew progression, bots, and local battle server all run locally on your PC. You only need a connection once to download the files.
+No. The hangar, economy, crew progression, bots, and local battle server all run locally on your PC. You only need a connection to download releases, the optional Extended Battles expansion, or check for updates.
 
 **Where are my profile, saves, and replays stored?**
-All player progress, settings, and replays live inside the game folder under `res_mods/0.8.2/scripts/client/gui/mods/rehangar/rehx/` (`profiles/`, `replays/`, and `config.json`). Copying that folder backs up or transfers everything.
+All player progress, settings, and replays live inside the game folder under `res_mods/0.8.2/scripts/client/gui/mods/rehangar/rehx/` (`profiles/`, `replays/`, and `config.json`). Built-in launcher updates never overwrite your saves or settings. Copying that folder backs up or transfers everything.
 
-**What's open in this repository for modders?**
-Open assets in the repository include maps, custom hangars (`spaces/`), UI and localization files (`gui/`, `text/`, `system/`), bot navigation graphs (`navgraphs/`), and the mode-switcher script (`tools/switch_mode.py`). Ready-to-play builds with the core engine, launcher, and 3D Studio are distributed in [Releases](../../releases/latest).
+**Where can I get builds, updates, and news?**
+All official builds, expansion packs, `SHA256SUMS.txt` checksums, and VirusTotal scan links are published in [Releases](../../releases/latest). Follow development updates and community polls on Telegram: [**@rehangar_x**](https://t.me/rehangar_x).
 
 ---
 
