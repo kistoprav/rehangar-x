@@ -81,7 +81,7 @@ Huge thanks to everyone who helped make **ReHangar X** possible:
 * **fr3asikx** — creator of [`WoT-0.8.2-offline-Battles`](https://github.com/fr3asikx/WoT-0.8.2-offline-Battles), for early collaboration and consultations.
 * **pengw0048** — author of `wot-offline-battles`, for research and consultations on bot physics and navigation.
 * **Sudo (`sudo ./god`) & Arrofur** — developers of *OFFHANGAR 2.0*, for inspiring the bot system.
-* **FireToG** — developer of the 0.9.3 offline mod and CBT tester.
+* **FireToG** — developer of the 0.9.1 offline mod and CBT tester.
 * **SigmaTel71, DrWeb7_1, goofy67** — creators of the original `mod_offhangar_legacy` foundation.
 * **KorbenDallas, AnatoliKarpov, Brigadier**, and the entire **WoT Offline Center** community — for CBT testing, feedback, and support.
 * **WoT 0.8.2 modding pioneers & BigWorld researchers** — creators of early offline hangars (`OffHangar` and others) who laid the groundwork for preserving classic versions of the game.
