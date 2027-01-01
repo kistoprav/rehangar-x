@@ -6,7 +6,7 @@
 
 ## "The classic they can't take away"
 
-Tired of one-sided 3-minute stomps in modern tank games? Burned out by bloated mechanics and endless gimmicky vehicles that make you want to uninstall? If you miss the era when tanks felt genuinely responsive, matches had room to breathe, and landing a lucky artillery shell gave you a story for the rest of the night - **ReHangar X** is here to revive the **classic World of Tanks** era. As of **v2.1.1**, it supports both **World of Tanks 0.8.2** and **World of Tanks 0.7.5**, linked by shared cross-version Career progression.
+Tired of one-sided 3-minute stomps in modern tank games? Burned out by bloated mechanics and endless gimmicky vehicles that make you want to uninstall? If you miss the era when tanks felt genuinely responsive, matches had room to breathe, and landing a lucky artillery shell gave you a story for the rest of the night - **ReHangar X** is here to revive the **classic World of Tanks** era. As of **v2.1.2**, it supports both **World of Tanks 0.8.2** and **World of Tanks 0.7.5**, linked by shared cross-version Career progression.
 
 ---
 
@@ -23,7 +23,7 @@ Tired of one-sided 3-minute stomps in modern tank games? Burned out by bloated m
 * **Smart Minimap, 2-row carousel, 2K/4K & night battles:** built-in live **1-row / 2-row tank carousel** toggle, floating borderless hitlog, efficiency strip, and smart minimap with 4 individual toggles for third-party mod compatibility, true 1:1 Borderless `1920x1080` windowing, working FPS cap, native UI and reticle scaling for 2K/4K displays, plus night battles with headlights and dynamic gun/explosion lighting.
 * **Launcher v2.1 & 3D Route Studio:** the upgraded `ReHangarLauncher.exe` lets you switch `0.8.2 <-> 0.7.5` right on the home screen, shows your shared Career status, opens "What's New", and manages hangars, graphics, FPS limits, replays, and updates (with automatic `.user_mod.bak` backup for custom SWFs). `ReHangarStudio.exe` lets you inspect 3D cover layers, edit bot routes, and spectate live battles.
 
-Full v2.1.1 changelog (RU): [RELEASE_NOTES_v2.1.1.md](RELEASE_NOTES_v2.1.1.md).
+Full v2.1.2 changelog (RU): [RELEASE_NOTES_v2.1.2.md](RELEASE_NOTES_v2.1.2.md).
 
 ---
 
@@ -60,7 +60,7 @@ Full v2.1.1 changelog (RU): [RELEASE_NOTES_v2.1.1.md](RELEASE_NOTES_v2.1.1.md).
    * **World of Tanks 0.8.2:** [Download RU (`#349`)](https://public-repo.com/wot/World-of-tanks-pre1.0/0.8.02/RU/World_of_Tanks_0.08.02.00.00_RU_0349_SD.7z) | [Download EU (`#335`)](https://public-repo.com/wot/World-of-tanks-pre1.0/0.8.02/EU/World_of_Tanks_0.08.02.00.00_EU_0335_SD.7z)
    * **World of Tanks 0.7.5:** [Download RU (`#261`)](https://public-repo.com/wot/World-of-tanks-pre1.0/0.7.05/RU/World_of_Tanks_0.07.05.00.00_RU_0261_SD.7z) | [Download EU (`#242`)](https://public-repo.com/wot/World-of-tanks-pre1.0/0.7.05/EU/World_of_Tanks_0.07.05.00.00_EU_0242_SD.7z)
    * *Looking for NA or other regional archives? Check [wot-offline.global](https://wot-offline.global/).*
-2. **Install ReHangar X v2.1.1:** grab the archive from [Releases](../../releases/latest) and extract into the client root folder, overwriting files when prompted (`ReHangarX_v2.1.1.zip` for `0.8.2`, `ReHangarX_075_v2.1.1.zip` for `0.7.5`).
+2. **Install ReHangar X v2.1.2:** grab the archive from [Releases](../../releases/latest) and extract into the client root folder, overwriting files when prompted (`ReHangarX_v2.1.2.zip` for `0.8.2`, `ReHangarX_075_v2.1.2.zip` for `0.7.5`).
 3. **Launch and play:** run `ReHangarLauncher.exe`, pick your version (`0.8.2` or `0.7.5`) and mode, and hit **PLAY**. The optional **Expansion Pack** (all 372 vehicles and 45 maps for `0.8.2 Extended Battles`) can be downloaded and installed in one click right inside `ReHangarLauncher.exe` (or extracted manually to `res_mods/0.8.2/packages/`).
 
 Updates, previews, and community chat: Telegram [**@rehangar_x**](https://t.me/rehangar_x).
